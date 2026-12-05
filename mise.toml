@@ -3,7 +3,7 @@ go = "1.27.4"
 goreleaser = "2.20.4"
 packslip = "1.11.5"
 # The integration tests shell out to the real jj; without it they skip.
-jj = "0.47.1"
+jj = "0.48.0"
 
 [tasks.test]
 description = "Run all Go tests, including the real-jj integration tests"
